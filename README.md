@@ -52,3 +52,4 @@ A list goes through `readList` (split into lines), `findNumbers` (find the numbe
 - `FLC` is read as "financial lease company" by most guides and as "public subsidiary of a foreign company" by others. The page says so.
 
 Fonts: Geist and Geist Mono, under the SIL Open Font License (`fonts/OFL.txt`).
+Live page: https://effulgent-medovik-218fb7.netlify.app/
